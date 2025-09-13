@@ -1,0 +1,38 @@
+[project]
+name = 'On-Chain-Budget-Tracker'
+description = ''
+authors = []
+telemetry = true
+cache_dir = '.\.cache'
+requirements = []
+[contracts.On-Chain-Budget-Tracker]
+path = 'contracts/On-Chain-Budget-Tracker.clar'
+clarity_version = 3
+epoch = 3.1
+
+[contracts.project-analytics]
+path = 'contracts/project-analytics.clar'
+clarity_version = 3
+epoch = 3.1
+
+[contracts.ngo-reputation]
+path = 'contracts/ngo-reputation.clar'
+clarity_version = 3
+epoch = 3.1
+
+[contracts.emergency-funding-pool]
+path = 'contracts/emergency-funding-pool.clar'
+clarity_version = 3
+epoch = 3.1
+[repl.analysis]
+passes = ['check_checker']
+
+[repl.analysis.check_checker]
+strict = false
+trusted_sender = false
+trusted_caller = false
+callee_filter = false
+
+[repl.remote_data]
+enabled = false
+api_url = 'https://api.hiro.so'
